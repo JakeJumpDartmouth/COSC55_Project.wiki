@@ -2,7 +2,7 @@ Welcome to the COSC55_Project wiki!
 
 # Securing Data in Transit with a Public Key Infrastructure (PKI)
 
-##*Overview:*
+## *Overview:*
 
 Public Key Infrastructure (PKI) is a framework that uses public and private cryptographic key pairs and digital certificates to secure data in transit between different systems — in our case a server and clients.
 

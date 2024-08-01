@@ -4,6 +4,8 @@
 
 Public Key Infrastructure (PKI) is a framework that uses public and private cryptographic key pairs and digital certificates to secure data in transit between different systems — in our case a server and clients.
 
+In our project, we seek to create a simple web application that uses PKI when communicating with clients.
+
 ## *Relevant AWS Services:*
 
 1. **AWS Certificate Manager (ACM):** Manages SSL/TLS certificates for AWS services and applications.

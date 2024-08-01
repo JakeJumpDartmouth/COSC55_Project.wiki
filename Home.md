@@ -1,12 +1,10 @@
-Welcome to the COSC55_Project wiki!
-
 # Securing Data in Transit with a Public Key Infrastructure (PKI)
 
 ## *Overview:*
 
 Public Key Infrastructure (PKI) is a framework that uses public and private cryptographic key pairs and digital certificates to secure data in transit between different systems — in our case a server and clients.
 
-*Relevant AWS Services:*
+## *Relevant AWS Services:*
 
 1. **AWS Certificate Manager (ACM):** Manages SSL/TLS certificates for AWS services and applications.
 2. **Amazon CloudFront:** Uses SSL/TLS to securely deliver content over HTTPS.
@@ -17,7 +15,7 @@ Public Key Infrastructure (PKI) is a framework that uses public and private cryp
 
 
 
-*References and Tutorials:*
+## *References and Tutorials:*
 
 1. [AWS Certificate Manager (ACM) Documentation](https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html)
 2. [AWS CloudHSM Documentation](https://docs.aws.amazon.com/cloudhsm/latest/userguide/)

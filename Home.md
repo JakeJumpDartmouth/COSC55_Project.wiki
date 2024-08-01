@@ -21,5 +21,4 @@ Public Key Infrastructure (PKI) is a framework that uses public and private cryp
 1. [AWS Certificate Manager (ACM) Documentation](https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html)
 2. [AWS CloudHSM Documentation](https://docs.aws.amazon.com/cloudhsm/latest/userguide/)
 3. [AWS Key Management Service (KMS) Documentation](https://docs.aws.amazon.com/kms/latest/developerguide/overview.html)
-4. [SSL/TLS Best Practices with AWS](https://aws.amazon.com/blogs/security/how-to-use-aws-certificate-manager-with-aws-cloudfront/)
-5. [Implementing SSL/TLS on ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-ssl-load-balancers.html)
+4. [Implementing SSL/TLS on ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-ssl-load-balancers.html)

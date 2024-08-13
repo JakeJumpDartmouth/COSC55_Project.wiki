@@ -12,11 +12,11 @@
 - Web Server Security Group:
   Allow HTTPS (port 443) from the ELB.
   Restrict SSH (port 22) to specific IPs.
-2. Application Server Security Group:
-- Allow traffic from the Web Server.
-- Deny all other inbound traffic.
-3. RDS Security Group:
-- Allow connections from the Application Server.
+- Application Server Security Group:
+  Allow traffic from the Web Server.
+  Deny all other inbound traffic.
+- RDS Security Group:
+  Allow connections from the Application Server.
 
 # EC2 Instances and AMI Templates
 1. Web Server:

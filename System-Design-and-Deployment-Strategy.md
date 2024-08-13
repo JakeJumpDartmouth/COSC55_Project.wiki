@@ -1,5 +1,5 @@
 
-[Link to Diagram]
+[Link to diagram](https://hackmd.io/@Ollie26/SJG3AV_5A)
 
 
 # Networking Config

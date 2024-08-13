@@ -1,3 +1,7 @@
+
+[Link to Diagram]
+
+
 # Networking Config
 1. Create a VPC:
 - Set up a VPC with two subnets:

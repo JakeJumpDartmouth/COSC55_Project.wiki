@@ -1,9 +1,8 @@
 # Networking Config
 1. Create a VPC:
- Set up a VPC with two subnets:
-
-  Public Subnet: For the Elastic Load Balancer (ELB) and Web Server (EC2 instance).
-  Private Subnet: For the Application Server (EC2 instance) and RDS (Relational Database Service) instance.
+ - Set up a VPC with two subnets:
+  - Public Subnet: For the Elastic Load Balancer (ELB) and Web Server (EC2 instance).
+  - Private Subnet: For the Application Server (EC2 instance) and RDS (Relational Database Service) instance.
 2. Set Up Route Tables:
  Public Subnet: Route traffic through an Internet Gateway.
  Private Subnet: Internal routing only, no direct internet access.

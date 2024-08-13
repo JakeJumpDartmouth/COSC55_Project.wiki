@@ -1,8 +1,9 @@
+# Diagram
 
 [Link to diagram](https://hackmd.io/@Ollie26/SJG3AV_5A)
 
 
-# Networking Config
+## Networking Config
 1. Create a VPC:
 - Set up a VPC with two subnets:
   A Public Subnet for the Elastic Load Balancer (ELB) and Web Server (EC2 instance).

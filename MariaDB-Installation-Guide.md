@@ -119,7 +119,7 @@ Red Hat Server
 
 2. Configure security groups in AWS to allow traffic on port 3306 between your servers.
 
-![Picture of Security Group](pictures/Screen Shot 2024-08-27 at 7.44.36 PM.png)
+![Picture of Security Group](https://github.com/JakeJumpDartmouth/COSC55_Project/blob/main/pictures/Screen%20Shot%202024-08-27%20at%207.44.36%20PM.png)
 
 
 

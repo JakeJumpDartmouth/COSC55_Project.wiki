@@ -39,7 +39,7 @@ Verification through the SSL report from Qualys confirms that the SSL/TLS config
 
 
 # Our Process and Reflection
-[click here for our story and reflection of developing the project](https://github.com/JakeJumpDartmouth/COSC55_Project/wiki/Project-Reflection)
+[click here for our story and reflection of developing the project](https://github.com/JakeJumpDartmouth/COSC55_Project/wiki/Our-Project-Process-and-Reflection)
 
 # References
 [click here for our references page](https://github.com/JakeJumpDartmouth/COSC55_Project/wiki/References)

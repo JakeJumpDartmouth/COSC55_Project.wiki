@@ -9,14 +9,14 @@ Hosts the web application, including the HTML and PHP files. This instance is ac
 ## Backend EC2 Instances
 Four private EC2 instances, each hosting a MySQL database for a specific department (Sales, HR, Engineering, IT). These instances communicate with the public EC2 instance via private IP addresses, ensuring that the database servers are not exposed to the public internet.
 
-[Insert System Architecture Diagram Here]
+![image](https://github.com/JakeJumpDartmouth/COSC55_Project/blob/main/pictures/Screen%20Shot%202024-08-27%20at%2011.30.32%20PM.png)
 
 # Key Features and Functionality
 ## User Authentication and Department Selection
 
 The web application starts with a login page where users must enter their username, name, password, and department. This information is processed via a PHP script that validates the credentials and redirects the user to the appropriate department page.
 
-[Insert Screenshot of Login Page Here]
+![image](https://github.com/JakeJumpDartmouth/COSC55_Project/blob/main/pictures/Screen%20Shot%202024-08-27%20at%207.46.21%20PM.png)
 
 ### idex.php
 The index.php file handles the authentication logic, checking if the provided username and password match the expected values. Based on the selected department, users are redirected to their department-specific page with their name passed as a URL parameter.
@@ -25,7 +25,8 @@ The index.php file handles the authentication logic, checking if the provided us
 
 Upon successful login, users are redirected to a department-specific page that displays personalized content based on their department selection. Each page fetches data from the corresponding MySQL database and presents it in a tabular format.
 
-[Insert Screenshot of Department Page (e.g., Engineering Department) Here]
+![image](https://github.com/JakeJumpDartmouth/COSC55_Project/blob/main/pictures/Screen%20Shot%202024-08-27%20at%207.46.47%20PM.png)
+![image](https://github.com/JakeJumpDartmouth/COSC55_Project/blob/main/pictures/Screen%20Shot%202024-08-27%20at%207.47.00%20PM.png)
 
 ### Department Pages
 The department pages (e.g., engineering.php) connect to the backend MySQL database using PHP and query the database for relevant employee information. The results are displayed in an HTML table format.
@@ -34,7 +35,7 @@ The department pages (e.g., engineering.php) connect to the backend MySQL databa
 
 Each department's data is stored in a dedicated MySQL database on a private EC2 instance. These instances communicate with the public EC2 instance via private IP addresses within the same subnet. This setup ensures that the database instances are isolated from the public internet, enhancing security.
 
-[Insert Screenshot of a Sample Database Query Result Here]
+![image](https://github.com/JakeJumpDartmouth/COSC55_Project/blob/main/pictures/Screen%20Shot%202024-08-27%20at%207.48.12%20PM.png)
 
 ### Database Querieing
 The PHP scripts used to connect to the databases include error handling to ensure that any connection issues are appropriately flagged, with descriptive error messages to aid in troubleshooting.
@@ -43,7 +44,7 @@ The PHP scripts used to connect to the databases include error handling to ensur
 
 The entire application is accessible only via HTTPS, providing encryption for all data transmitted between the client and server. The SSL/TLS certificate is managed by AWS Certificate Manager, ensuring that the certificate is always up to date.
 
-[Insert Screenshot of HTTPS-Enabled Browser Address Bar Here]
+![image](https://github.com/JakeJumpDartmouth/COSC55_Project/blob/main/pictures/Screen%20Shot%202024-08-27%20at%2011.32.13%20PM.png)
 
 # Use Cases and Scenarios
 

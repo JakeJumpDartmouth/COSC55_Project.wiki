@@ -44,7 +44,7 @@ Inbound Rules:
 Inbound Rules:
 
 - Allow MySQL (port 3306) traffic only from the Web Server's private IP.
-- Deny all other inbound traffic.
+- Restrict SSH (port 22) to specific IP addresses for secure access.
 
 # EC2 Instances and AMI Templates
 
@@ -70,7 +70,7 @@ Inbound Rules:
 ## SSL/TLS Certificate Management:
 
 1. Request Certificate:
-- Use AWS Certificate Manager to obtain an SSL/TLS certificate.
+- Get a Certificate through Let's Encrypt and import it into AWS
 - Attach the certificate to the web server to enable HTTPS.
 
 # Deployment Diagram

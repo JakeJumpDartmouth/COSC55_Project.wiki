@@ -37,6 +37,7 @@ Verification through the SSL report from Qualys confirms that the SSL/TLS config
 
 # Security Solution Implementation and Documentation
 [click here for implementation specs of the security solution](https://github.com/JakeJumpDartmouth/COSC55_Project/wiki/Security-Solution-Implementation)
+
 [click here for documentation of the final project](https://github.com/JakeJumpDartmouth/COSC55_Project/wiki/Project-Documentation)
 
 

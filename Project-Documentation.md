@@ -16,19 +16,16 @@ The index.html file serves as the entry point to the website, presenting a login
 
 ### *index.php* - User Authentication and Redirection:
 
-*The index.php file processes the form data submitted from index.html. It handles user authentication and redirects users to their respective department pages.
-The script begins by defining the correct username (LJ26) and password (Goldstein). It checks whether the form was submitted via a POST request and then retrieves the submitted data (username, name, password, and department).
-If the submitted username and password match the predefined correct values, the script proceeds to redirect the user based on their department.
-Redirection is handled by a switch statement that checks the department value. Depending on the department, the user is redirected to the corresponding departmental page (sales.php, engineering.php, hr.php, or it.php), with their name passed as a URL parameter.*
+The index.php file processes the form data submitted from index.html. It handles user authentication and redirects users to their respective department pages. The script begins by defining the correct username (LJ26) and password (Goldstein). It checks whether the form was submitted via a POST request and then retrieves the submitted data (username, name, password, and department). If the submitted username and password match the predefined correct values, the script proceeds to redirect the user based on their department. Redirection is handled by a switch statement that checks the department value. Depending on the department, the user is redirected to the corresponding departmental page (sales.php, engineering.php, hr.php, or it.php), with their name passed as a URL parameter.
 
 ### *engineering.php* - Department-Specific Content Delivery:
 
-*The engineering.php file is an example of a departmental page that displays resources related to the Engineering department.
+The engineering.php file is an example of a departmental page that displays resources related to the Engineering department.
 The script begins by establishing a connection to the MySQL database. It uses the server’s private IP address, along with the database credentials (root user and fat password), and connects to the engineering database. The connection is checked for errors, and the script terminates with an error message if the connection fails.
 A SQL query is executed to select all records from the employees table within the engineering database. The query results are stored in the $result variable.
 The script checks if there are any rows returned by the query. If so, it loops through each row and outputs the data (ID, Name, Job Title) in an HTML table format. If no records are found, a message indicating "No results found" is displayed.
 At the top of the page, the user is greeted with a personalized message that includes their name, which was passed as a parameter in the URL.
-This development approach ensures that users can securely log in, are authenticated, and then are provided with the correct departmental resources based on their input. The use of PHP for back-end processing and MySQL for data management allows for a dynamic and interactive user experience.*
+This development approach ensures that users can securely log in, are authenticated, and then are provided with the correct departmental resources based on their input. The use of PHP for back-end processing and MySQL for data management allows for a dynamic and interactive user experience.
 
 ## 4. Database Infrastructure
 The database infrastructure was implemented using MariaDB, with databases set up on both Amazon Linux 2 and Red Hat servers. Each department has a dedicated MySQL database, hosted on a separate EC2 instance within the same subnet. These databases are accessed using private IP addresses, ensuring that data remains secure within the internal network.

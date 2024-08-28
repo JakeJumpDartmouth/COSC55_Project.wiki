@@ -1,3 +1,5 @@
+![image](https://github.com/JakeJumpDartmouth/COSC55_Project/blob/main/pictures/Screen%20Shot%202024-08-27%20at%2011.30.32%20PM.png)
+
 # Networking Configuration
 ## *Virtual Private Cloud (VPC):*
 

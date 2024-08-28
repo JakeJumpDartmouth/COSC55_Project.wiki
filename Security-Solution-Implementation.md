@@ -30,7 +30,7 @@ Index.html: This HTML file creates a simple landing page with a form where users
 Index.php: This PHP script handles form submissions from the landing page. It checks the provided username and password against hardcoded credentials, and if correct, redirects the user to a department-specific page. The script includes the user's name in the URL for a personalized greeting on the destination page.
 ![image](https://github.com/JakeJumpDartmouth/COSC55_Project/blob/main/pictures/Screen%20Shot%202024-08-27%20at%207.47.39%20PM.png)
 
-engineering.php (all department files are very similar): need comments here
+engineering.php (all department files are very similar): This script connects to the engineering database, retrieves employee data, and displays it in a formatted table on an HTML page.
 ![image](https://github.com/JakeJumpDartmouth/COSC55_Project/blob/main/pictures/Screen%20Shot%202024-08-27%20at%207.47.50%20PM.png)
 ![image](https://github.com/JakeJumpDartmouth/COSC55_Project/blob/main/pictures/Screen%20Shot%202024-08-27%20at%207.48.00%20PM.png)
 

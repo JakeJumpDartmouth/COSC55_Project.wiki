@@ -24,7 +24,7 @@ Start page with login:
 Department page:
 ![image](https://github.com/JakeJumpDartmouth/COSC55_Project/blob/main/pictures/Screen%20Shot%202024-08-27%20at%207.46.47%20PM.png)
 
-Index.html: need comments here
+Index.html: This HTML file creates a simple landing page with a form where users can input their username, name, password, and select a department. The form is styled with CSS to be centered on the page and visually appealing. Upon submission, the form data is sent to index.php for processing.
 ![image](https://github.com/JakeJumpDartmouth/COSC55_Project/blob/main/pictures/Screen%20Shot%202024-08-27%20at%207.47.30%20PM.png)
 
 Index.php: need comments here

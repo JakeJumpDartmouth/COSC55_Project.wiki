@@ -8,7 +8,9 @@ In our project, we seek to create a simple web application that uses PKI when co
 
 ## *Documentation:*
 [Updated Deployment and Testing](https://github.com/JakeJumpDartmouth/COSC55_Project/wiki/Updated-Deployment-and-Testing)
+
 [Updated System Design and Deployment Strategy](https://github.com/JakeJumpDartmouth/COSC55_Project/wiki/Updated-System-Design-and-Deployment-Strategy)
+
 **[Cloud Security Solution](https://github.com/JakeJumpDartmouth/COSC55_Project/wiki/Cloud-Security-Solution)**
 
 ## *Relevant AWS Services:*

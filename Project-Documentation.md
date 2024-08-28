@@ -12,10 +12,7 @@ The development of the website involved creating both front-end and back-end com
 
 ### *index.html* - User Login and Department Selection:
 
-The index.html file serves as the entry point to the website, presenting a login form for users. This form captures the username, name, password, and department information from the user.
-The form is contained within a <div> with the class container, ensuring it is centered and styled appropriately.
-Each input field (Username, Name, Password) is wrapped in a <div> with the class form-group to maintain consistent styling. The department is selected via a dropdown <select> element, with options for Sales, Engineering, HR, and IT.
-The form data is submitted via the POST method to index.php, where it is processed for authentication and routing.
+The index.html file serves as the entry point to the website, presenting a login form for users. This form captures the username, name, password, and department information from the user. The form is contained within a <div> with the class container, ensuring it is centered and styled appropriately. Each input field (Username, Name, Password) is wrapped in a <div> with the class form-group to maintain consistent styling. The department is selected via a dropdown <select> element, with options for Sales, Engineering, HR, and IT. The form data is submitted via the POST method to index.php, where it is processed for authentication and routing.
 
 ### *index.php* - User Authentication and Redirection:
 

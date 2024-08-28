@@ -39,6 +39,7 @@ Inbound Rules:
 - Allow HTTPS (port 443) from any IP (0.0.0.0/0).
 - Restrict SSH (port 22) to specific IP addresses for secure access.
 
+
 2. Database Security Group:
 
 Inbound Rules:

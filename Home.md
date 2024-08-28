@@ -6,13 +6,19 @@ Public Key Infrastructure (PKI) is a framework that uses public and private cryp
 
 In our project, we seek to create a simple web application that uses PKI when communicating with clients.
 
+## *Documentation:*
+[Updated Deployment and Testing](https://github.com/JakeJumpDartmouth/COSC55_Project/wiki/Updated-Deployment-and-Testing)
+[Updated System Design and Deployment Strategy](https://github.com/JakeJumpDartmouth/COSC55_Project/wiki/Updated-System-Design-and-Deployment-Strategy)
+**[Cloud Security Solution](https://github.com/JakeJumpDartmouth/COSC55_Project/wiki/Cloud-Security-Solution)**
+
 ## *Relevant AWS Services:*
 
-1. **AWS Certificate Manager (ACM):** Manages SSL/TLS certificates for AWS services and applications.
-2. **Amazon CloudFront:** Uses SSL/TLS to securely deliver content over HTTPS.
-3. **AWS CloudHSM:** Provides dedicated hardware security modules (HSMs) to generate and manage cryptographic keys.
-4. **AWS Key Management Service (KMS):** Manages cryptographic keys and integrates with other AWS services to secure data.
-5. **Elastic Load Balancing (ELB):** Provides SSL/TLS termination to offload encryption/decryption work from application servers.
+1. **AWS VPCs:** Use to create a virtual private cloud with a subnet inside.
+2. **AWS EC2:** Instances can host web servers through apache or databases through MySQL.
+3. **AWS Certificate Manager (ACM):** Manages SSL/TLS certificates for AWS services and applications.
+4. **Amazon CloudFront:** Uses SSL/TLS to securely deliver content over HTTPS.
+5. **AWS S3 buckets:** Stores data for backups.
+
 
 
 

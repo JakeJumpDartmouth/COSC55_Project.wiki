@@ -47,4 +47,6 @@ Accessing the sql database on the redhat instance from the linux 2 instance usin
 
 Take note of the bind address, it is the private ip of the instance.
 
+![image](https://github.com/JakeJumpDartmouth/COSC55_Project/blob/main/pictures/Screen%20Shot%202024-08-28%20at%2012.09.57%20AM.png)
+
 ## For detailed documentation on implementing Maria DB please click [here](https://github.com/JakeJumpDartmouth/COSC55_Project/wiki/MariaDB-Installation-Guide)

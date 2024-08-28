@@ -1,5 +1,5 @@
 # Overview of Security and Web Systems Implementation
-This document outlines the key steps and components involved in the implementation of a secure web system using Amazon Web Services (AWS). The solution is designed to provide a robust infrastructure for a web application with secure data handling and database management.
+This document outlines the key steps and components involved in the implementation of a secure web system using AWS. The solution is designed to provide infrastructure for a web application with secure data handling and database management.
 
 ## 1. Domain and SSL Configuration
 A proper HTTPS domain was established using an Amazon Linux 2 instance, with the domain named ljpki.duckdns.org. The security of the HTTPS configuration was validated using the SSL report from Qualys, ensuring that the Apache web server was correctly configured and operational. The use of HTTPS ensures encrypted communication between the client and server, safeguarding data in transit.
